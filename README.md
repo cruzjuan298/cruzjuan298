@@ -6,7 +6,7 @@
 
 <div align="center">
    <h2>🪪 About me </h2>
-    <p> I'm an aspiring Software Enginner specializing in Full Stack Development. I enjoy building solutions to problems I have, as well as customizing my development tools. </p>
+    <p> I'm a current Computer Science student at Syracuse University. I enjoy building solutions to problems I have, as well as customizing my development tools. </p>
 </div>
 
 <div align="center">
@@ -39,7 +39,7 @@
     </div>
 <div align="center">
     <h2 align="center"> 💻 Github Stats </h2>
-    <p> Dive into the logisitcs of my github activity. Im very active and plan to for a very long time! </p>
+    <p> Dive into the logisitcs of my github activity. Im very active! </p>
     <table align="center" width="100%" height="100%" >
         <tr>
             <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=juancruzfl&theme=github_dark" alt="Juans GitHub Stats"/></td>   
